@@ -51,7 +51,7 @@ const ContactSection = () => {
 
         {/* Map */}
         <FadeIn delay={300}>
-          <div className="rounded-2xl overflow-hidden shadow-xl h-80">
+          <div className="rounded-xl sm:rounded-2xl overflow-hidden shadow-xl h-60 sm:h-80">
             <iframe
               title="Lé Vantage Cafe Bar Location"
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.6!2d78.4102!3d17.4318!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb90c8add0581f%3A0x8abc68ae1ae21e10!2sL%C3%A9%20Vantage%20Cafe%20Bar!5e0!3m2!1sen!2sin!4v1710600000000"
