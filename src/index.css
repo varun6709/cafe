@@ -104,7 +104,7 @@
 
 @layer components {
   .section-padding {
-    @apply px-6 py-20 md:px-12 lg:px-24 lg:py-28;
+    @apply px-4 py-14 sm:px-6 sm:py-20 md:px-12 lg:px-24 lg:py-28;
   }
 
   .text-gradient {
@@ -132,6 +132,14 @@
 
   .animate-shimmer {
     animation: shimmer 3s ease-in-out infinite;
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
   }
 }
 

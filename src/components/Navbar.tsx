@@ -36,7 +36,7 @@ const Navbar = () => {
         </a>
 
         {/* Desktop */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden lg:flex items-center gap-6 xl:gap-8">
           {links.map((link) => (
             <Magnet key={link.href} strength={0.15}>
               <a
@@ -51,7 +51,7 @@ const Navbar = () => {
           ))}
         </div>
 
-        <Magnet strength={0.2} className="hidden md:block">
+        <Magnet strength={0.2} className="hidden lg:block">
           <a
             href="#reserve"
             className="bg-primary text-primary-foreground px-6 py-2.5 rounded-full font-body text-sm font-medium tracking-wide hover:bg-primary/90 transition-colors"
@@ -63,7 +63,7 @@ const Navbar = () => {
         {/* Mobile toggle */}
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
-          className={`md:hidden flex flex-col gap-1.5 ${scrolled ? "text-foreground" : "text-primary-foreground"}`}
+          className={`lg:hidden flex flex-col gap-1.5 ${scrolled ? "text-foreground" : "text-primary-foreground"}`}
         >
           <span className={`block w-6 h-0.5 bg-current transition-transform ${mobileOpen ? "rotate-45 translate-y-2" : ""}`} />
           <span className={`block w-6 h-0.5 bg-current transition-opacity ${mobileOpen ? "opacity-0" : ""}`} />
@@ -73,7 +73,7 @@ const Navbar = () => {
 
       {/* Mobile menu */}
       {mobileOpen && (
-        <div className="md:hidden bg-background/95 backdrop-blur-lg border-t border-border mt-2">
+        <div className="lg:hidden bg-background/95 backdrop-blur-lg border-t border-border mt-2">
           <div className="flex flex-col p-6 gap-4">
             {links.map((link) => (
               <a
