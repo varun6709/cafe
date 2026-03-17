@@ -1,8 +1,8 @@
 const Footer = () => {
   return (
-    <footer className="bg-foreground text-primary-foreground py-16 px-6">
+    <footer className="bg-foreground text-primary-foreground py-10 sm:py-16 px-4 sm:px-6">
       <div className="max-w-7xl mx-auto">
-        <div className="grid md:grid-cols-4 gap-10 mb-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 sm:gap-10 mb-10 sm:mb-12">
           <div className="md:col-span-2">
             <h3 className="font-display text-3xl font-bold mb-4">Lé Vantage</h3>
             <p className="font-body text-primary-foreground/70 leading-relaxed max-w-md">
