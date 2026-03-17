@@ -79,7 +79,7 @@ const MenuSection = () => {
               <button
                 key={cat}
                 onClick={() => setActiveCategory(cat)}
-                className={`px-5 py-2 rounded-full font-body text-sm font-medium transition-all duration-300 ${
+                className={`px-4 sm:px-5 py-2 rounded-full font-body text-xs sm:text-sm font-medium transition-all duration-300 whitespace-nowrap flex-shrink-0 ${
                   activeCategory === cat
                     ? "bg-primary text-primary-foreground shadow-lg scale-105"
                     : "bg-card text-muted-foreground hover:bg-primary/10 border border-border"
