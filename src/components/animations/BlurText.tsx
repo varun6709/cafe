@@ -27,7 +27,7 @@ const BlurText = ({ text, className = "", delay = 0 }: BlurTextProps) => {
   const words = text.split(" ");
 
   return (
-    <Tag ref={ref as any} className={`inline-block ${className}`}>
+    <span ref={ref} className={`inline-block ${className}`}>
       {words.map((word, i) => (
         <span
           key={i}
