@@ -32,7 +32,7 @@ const HeroSection = () => {
         </h1>
 
         <FadeIn delay={1000}>
-          <p className="font-body text-lg md:text-xl text-primary-foreground/85 max-w-2xl mx-auto mb-8 leading-relaxed">
+          <p className="font-body text-base sm:text-lg md:text-xl text-primary-foreground/85 max-w-2xl mx-auto mb-8 leading-relaxed px-2">
             A breathtaking European-inspired café in the heart of Jubilee Hills.
             Where every sip tells a story and every bite is a masterpiece.
           </p>
