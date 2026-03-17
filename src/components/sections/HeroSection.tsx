@@ -56,14 +56,14 @@ const HeroSection = () => {
         </FadeIn>
 
         <FadeIn delay={1500}>
-          <div className="flex items-center justify-center gap-6 mt-12 text-primary-foreground/70 font-body text-sm">
+          <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-6 mt-8 sm:mt-12 text-primary-foreground/70 font-body text-xs sm:text-sm">
             <div className="flex items-center gap-2">
               <span className="text-accent text-lg">★</span>
               <span>4.4 Rating</span>
             </div>
-            <span className="w-1 h-1 rounded-full bg-primary-foreground/40" />
+            <span className="w-1 h-1 rounded-full bg-primary-foreground/40 hidden sm:block" />
             <span>3,087+ Reviews</span>
-            <span className="w-1 h-1 rounded-full bg-primary-foreground/40" />
+            <span className="w-1 h-1 rounded-full bg-primary-foreground/40 hidden sm:block" />
             <span>Since 2018</span>
           </div>
         </FadeIn>

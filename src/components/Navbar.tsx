@@ -73,7 +73,7 @@ const Navbar = () => {
 
       {/* Mobile menu */}
       {mobileOpen && (
-        <div className="md:hidden bg-background/95 backdrop-blur-lg border-t border-border mt-2">
+        <div className="lg:hidden bg-background/95 backdrop-blur-lg border-t border-border mt-2">
           <div className="flex flex-col p-6 gap-4">
             {links.map((link) => (
               <a

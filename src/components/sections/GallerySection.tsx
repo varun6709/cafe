@@ -28,8 +28,8 @@ const GallerySection = () => {
           {images.map((img, i) => (
             <FadeIn key={i} delay={i * 100}>
               <div
-                className={`overflow-hidden rounded-xl group cursor-pointer ${
-                  i === 0 || i === 5 ? "md:row-span-2 aspect-[3/4]" : "aspect-square"
+                className={`overflow-hidden rounded-lg sm:rounded-xl group cursor-pointer ${
+                  i === 0 || i === 5 ? "md:row-span-2 aspect-square md:aspect-[3/4]" : "aspect-square"
                 }`}
               >
                 <img
