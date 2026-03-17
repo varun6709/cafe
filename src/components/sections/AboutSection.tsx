@@ -13,7 +13,7 @@ const AboutSection = () => {
   return (
     <section id="about" className="section-padding bg-background">
       <div className="max-w-7xl mx-auto">
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
+        <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
           {/* Image */}
           <FadeIn direction="right">
             <div className="relative">
