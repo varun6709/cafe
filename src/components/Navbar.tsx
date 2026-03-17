@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import Magnet from "../animations/Magnet";
+import Magnet from "@/components/animations/Magnet";
 
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
