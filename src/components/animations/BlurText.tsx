@@ -4,10 +4,9 @@ interface BlurTextProps {
   text: string;
   className?: string;
   delay?: number;
-  as?: keyof JSX.IntrinsicElements;
 }
 
-const BlurText = ({ text, className = "", delay = 0, as: Tag = "span" }: BlurTextProps) => {
+const BlurText = ({ text, className = "", delay = 0 }: BlurTextProps) => {
   const ref = useRef<HTMLElement>(null);
   const [isVisible, setIsVisible] = useState(false);
 
