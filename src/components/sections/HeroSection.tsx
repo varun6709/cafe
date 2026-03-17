@@ -23,10 +23,10 @@ const HeroSection = () => {
           </p>
         </FadeIn>
 
-        <h1 className="font-display text-5xl md:text-7xl lg:text-8xl font-bold text-primary-foreground mb-6 leading-tight">
+        <h1 className="font-display text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-bold text-primary-foreground mb-6 leading-tight">
           <BlurText text="Lé Vantage" delay={400} />
           <br />
-          <span className="text-accent font-display italic font-medium text-3xl md:text-4xl lg:text-5xl">
+          <span className="text-accent font-display italic font-medium text-2xl sm:text-3xl md:text-4xl lg:text-5xl">
             <BlurText text="Café & Bar" delay={800} />
           </span>
         </h1>
