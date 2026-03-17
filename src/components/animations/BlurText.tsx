@@ -42,7 +42,7 @@ const BlurText = ({ text, className = "", delay = 0 }: BlurTextProps) => {
           {word}
         </span>
       ))}
-    </Tag>
+    </span>
   );
 };
 
