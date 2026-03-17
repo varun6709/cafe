@@ -51,7 +51,7 @@ const Navbar = () => {
           ))}
         </div>
 
-        <Magnet strength={0.2} className="hidden md:block">
+        <Magnet strength={0.2} className="hidden lg:block">
           <a
             href="#reserve"
             className="bg-primary text-primary-foreground px-6 py-2.5 rounded-full font-body text-sm font-medium tracking-wide hover:bg-primary/90 transition-colors"
